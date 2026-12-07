@@ -1,0 +1,12 @@
+# whitelist: nothing is tracked - and so nothing is published - unless named here
+/*
+!/.gitignore
+!/_config.yml
+!/index.md
+!/404.md
+!/_layouts/
+!/_includes/
+!/assets/
+!/projects/
+!/ai/
+!/posts/

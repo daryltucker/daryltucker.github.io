@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="{{ '/assets/daryltucker.css' | relative_url }}">
+{% seo %}
+</head>
+<body>
+<header>
+<pre class="banner copper" aria-label="daryltucker">     _                  _ _              _
+  __| | __ _ _ __ _   _| | |_ _   _  ___| | _____ _ __
+ / _` |/ _` | '__| | | | | __| | | |/ __| |/ / _ \ '__|
+| (_| | (_| | |  | |_| | | |_| |_| | (__|   <  __/ |
+ \__,_|\__,_|_|   \__, |_|\__|\__,_|\___|_|\_\___|_|
+                  |___/</pre>
+<nav class="dim"><a href="{{ '/' | relative_url }}">home</a> <span class="sep">∷</span> <a href="{{ '/projects/' | relative_url }}">projects</a> <span class="sep">∷</span> <a href="{{ '/ai/' | relative_url }}">ai</a> <span class="sep">∷</span> <a href="{{ '/posts/' | relative_url }}">posts</a> <span class="sep">∷</span> <a href="https://github.com/daryltucker">github</a> <span class="sep">∷</span> <a href="https://huggingface.co/daryltucker">hugging face</a></nav>
+</header>
+<main>
+{{ content | replace: "∷", '<span class="sep">∷</span>' }}
+</main>
+<footer>
+<hr>
+<p class="dim"><a href="https://daryltucker.com/daryltucker">daryltucker.com</a> <span class="sep">∷</span> <a href="https://github.com/daryltucker">github</a> <span class="sep">∷</span> <a href="https://huggingface.co/daryltucker">hugging face</a> <span class="sep">∷</span> <a href="https://twitter.com/daryltucker">twitter</a></p>
+<p class="dim"><small>--- through gnosis, episteme parts from doxa ---</small></p>
+<!-- greetings to everyone still making 64k intros -->
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+title: daryltucker
+description: Tools for my own machines, the ones that work, and notes on the models I release.
+url: https://daryltucker.github.io
+author: Daryl Tucker
+lang: en
+
+# both are on GitHub Pages' supported list: page titles + descriptions + social cards, and a sitemap for search
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+
+# never built into the site (the whitelist .gitignore keeps them out of git as well)
+exclude: [README.md, justfile, Gemfile, Gemfile.lock]
